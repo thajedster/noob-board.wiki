@@ -1,6 +1,6 @@
 # Welcome to the noob-board wiki!
 
-## An anonymous goes to the website
+## Anonymous visitor
 - The landing page should be a "Visitor" page
 - The Visitor page will have limited access
 - The Visitor will have access to:
